@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#18181b"/>
+  <rect x="1" y="1" width="1198" height="798" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <text x="600" y="395" font-family="system-ui, sans-serif" font-size="72" font-weight="600" fill="#52525b" text-anchor="middle">Photo 3</text>
+  <text x="600" y="455" font-family="system-ui, sans-serif" font-size="28" fill="#3f3f46" text-anchor="middle">à remplacer dans /public/photos</text>
+</svg>

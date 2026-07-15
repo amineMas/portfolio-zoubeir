@@ -1,0 +1,60 @@
+{
+  "title_fr": "La carrière",
+  "title_en": "The Quarry",
+  "category_fr": "Reportage",
+  "category_en": "Reportage",
+  "cover": "/photos/43.JPG",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": true,
+  "order": 1,
+  "summary_fr": "Une immersion dans une carrière à ciel ouvert et le quotidien de ceux qui la font vivre.",
+  "summary_en": "An immersion in an open-pit quarry and the daily life of those who keep it running.",
+  "intro_fr": "Entre machines, poussière et gestes du quotidien, ce reportage suit le rythme d'un site d'extraction à ciel ouvert.",
+  "intro_en": "Among machinery, dust and everyday gestures, this reportage follows the rhythm of an open-pit extraction site.",
+  "photos": [
+    {
+      "src": "/photos/86.jpg",
+      "alt_fr": "Tir de mine dans une carrière à ciel ouvert, nuage de poussière et de débris.",
+      "alt_en": "Blast in an open-pit quarry, a cloud of dust and debris.",
+      "caption_fr": "Un tir de mine déchire la carrière.",
+      "caption_en": "A blast tears through the quarry."
+    },
+    {
+      "src": "/photos/43.JPG",
+      "alt_fr": "Ouvrier coiffé d'un keffieh, assis en surplomb d'un site d'extraction.",
+      "alt_en": "A worker in a keffiyeh, seated above an extraction site.",
+      "caption_fr": "Un ouvrier au repos, dominant le site.",
+      "caption_en": "A worker at rest, overlooking the site."
+    },
+    {
+      "src": "/photos/91.jpg",
+      "alt_fr": "Enfants jouant au football sous un pont-convoyeur industriel.",
+      "alt_en": "Children playing football under an industrial conveyor bridge.",
+      "caption_fr": "Partie de football sous les convoyeurs.",
+      "caption_en": "A football game beneath the conveyors."
+    },
+    {
+      "src": "/photos/22.JPG",
+      "alt_fr": "Site industriel vu à travers un pare-brise brisé, engin de chantier au premier plan.",
+      "alt_en": "Industrial site seen through a shattered windshield, machinery in the foreground.",
+      "caption_fr": "Le site vu à travers un pare-brise brisé.",
+      "caption_en": "The site seen through a shattered windshield."
+    },
+    {
+      "src": "/photos/29.JPG",
+      "alt_fr": "Vue en plongée d'une carrière à ciel ouvert, pelles mécaniques et camions-bennes au travail.",
+      "alt_en": "Overhead view of an open-pit quarry, excavators and dump trucks at work.",
+      "caption_fr": "Vue en plongée sur la carrière en activité.",
+      "caption_en": "An overhead view of the quarry at work."
+    },
+    {
+      "src": "/photos/52.JPG",
+      "alt_fr": "Installations de traitement et convoyeurs d'une carrière minière.",
+      "alt_en": "Processing plant and conveyors of a mining quarry.",
+      "caption_fr": "Les installations de traitement et leurs convoyeurs.",
+      "caption_en": "The processing plant and its conveyors."
+    }
+  ]
+}
