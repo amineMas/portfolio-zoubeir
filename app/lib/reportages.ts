@@ -135,16 +135,17 @@ export async function getHeroPhoto() {
   return r.photos.find((p) => p.src === r.cover) ?? r.photos[0];
 }
 
-// Photos de la section « À la une » : les premières des reportages mis en avant.
+// Section « À la une » : la COUVERTURE de chaque reportage mis en avant
+// (une par reportage), avec son titre et son slug pour le lien.
 export async function getFeaturedPhotos(limit = 3) {
-  const list = (await getReportages()).filter((r) => r.featured);
-  return list
-    .flatMap((r) =>
-      r.photos.map((p) => ({
-        ...p,
-        reportageSlug: r.slug,
-        category: r.category,
-      })),
-    )
-    .slice(0, limit);
+  const list = (await getReportages()).filter((r) => r.featured).slice(0, limit);
+  return list.map((r) => {
+    const cover = r.photos.find((p) => p.src === r.cover) ?? r.photos[0];
+    return {
+      ...cover,
+      reportageSlug: r.slug,
+      category: r.category,
+      title: r.title,
+    };
+  });
 }

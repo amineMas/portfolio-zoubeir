@@ -58,13 +58,10 @@ export default async function GaleriePage({
                       sizes="(max-width: 1152px) 100vw, 1152px"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
-                    <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-8">
+                    <figcaption className="absolute inset-x-0 bottom-0 p-5 sm:p-8">
                       <h2 className="text-display text-3xl text-white sm:text-5xl">
                         {t(r.title, locale)}
                       </h2>
-                      <span className="mb-1 shrink-0 text-[0.65rem] tracking-widest text-zinc-300 uppercase">
-                        {r.photos.length} {t(ui.gallery.photos, locale)}
-                      </span>
                     </figcaption>
                   </figure>
                 </Link>

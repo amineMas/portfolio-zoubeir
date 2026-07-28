@@ -1,0 +1,53 @@
+{
+  "title_fr": "Portraits de femmes",
+  "title_en": "",
+  "category_fr": "Reportage",
+  "category_en": "",
+  "cover": "/photos/portraits-de-femmes/04tun-zou.jpg",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": true,
+  "order": 3,
+  "summary_fr": "",
+  "summary_en": "",
+  "intro_fr": "",
+  "intro_en": "",
+  "photos": [
+    {
+      "src": "/photos/portraits-de-femmes/04tun-zou.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/portraits-de-femmes/05-tun-zou.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/portraits-de-femmes/06tn-zou.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/portraits-de-femmes/07tun-zou.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/portraits-de-femmes/10tn-zou.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    }
+  ]
+}

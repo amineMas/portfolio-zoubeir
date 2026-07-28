@@ -1,0 +1,60 @@
+{
+  "title_fr": "Emeer Guesmi",
+  "title_en": "",
+  "category_fr": "Reportage",
+  "category_en": "",
+  "cover": "/photos/emeer-guesmi/ez01.jpg",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": false,
+  "order": 7,
+  "summary_fr": "",
+  "summary_en": "",
+  "intro_fr": "",
+  "intro_en": "",
+  "photos": [
+    {
+      "src": "/photos/emeer-guesmi/ez01.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/emeer-guesmi/ez03.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/emeer-guesmi/ez06.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/emeer-guesmi/ez10.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/emeer-guesmi/ez13.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/emeer-guesmi/ez20.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    }
+  ]
+}

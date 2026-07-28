@@ -91,27 +91,25 @@ export default async function Home({
               <Link
                 href={`/${locale}/galerie/${photo.reportageSlug}`}
                 className="group block"
-                aria-label={t(photo.alt, locale)}
+                aria-label={t(photo.title, locale)}
               >
                 <figure className="relative aspect-[3/2] overflow-hidden bg-[var(--surface)]">
                   <Image
                     src={photo.src}
-                    alt={t(photo.alt, locale)}
+                    alt={t(photo.title, locale)}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                 </figure>
-                {photo.caption && (
-                  <figcaption className="mt-3 flex items-baseline justify-between gap-3">
-                    <span className="text-sm text-zinc-300">
-                      {t(photo.caption, locale)}
-                    </span>
-                    <span className="shrink-0 text-[0.65rem] tracking-widest text-zinc-600 uppercase">
-                      {t(photo.category, locale)}
-                    </span>
-                  </figcaption>
-                )}
+                <figcaption className="mt-3 flex items-baseline justify-between gap-3">
+                  <span className="text-display text-lg text-white">
+                    {t(photo.title, locale)}
+                  </span>
+                  <span className="shrink-0 text-[0.65rem] tracking-widest text-zinc-600 uppercase">
+                    {t(photo.category, locale)}
+                  </span>
+                </figcaption>
               </Link>
             </Reveal>
           ))}

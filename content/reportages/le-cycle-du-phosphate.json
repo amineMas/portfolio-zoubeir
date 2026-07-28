@@ -1,0 +1,53 @@
+{
+  "title_fr": "Le cycle du phosphate",
+  "title_en": "",
+  "category_fr": "Reportage",
+  "category_en": "",
+  "cover": "/photos/le-cycle-du-phosphate/05.jpg",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": true,
+  "order": 5,
+  "summary_fr": "",
+  "summary_en": "",
+  "intro_fr": "",
+  "intro_en": "",
+  "photos": [
+    {
+      "src": "/photos/le-cycle-du-phosphate/05.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/le-cycle-du-phosphate/20.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/le-cycle-du-phosphate/29.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/le-cycle-du-phosphate/43.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/le-cycle-du-phosphate/86.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    }
+  ]
+}

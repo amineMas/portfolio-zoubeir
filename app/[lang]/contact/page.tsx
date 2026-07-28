@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { isLocale, ui, t, type Locale } from "../../lib/i18n";
 
 // Coordonnées (identiques dans les deux langues, donc pas dans le dictionnaire).
-const EMAIL = "soubeir.souissi@gmail.com";
+const EMAIL = "zoubeir.souissi@gmail.com";
 const PHONE_DISPLAY = "+216 23 856 944";
 const PHONE_RAW = "+21623856944"; // format lien tel:
 const WHATSAPP = "21623856944"; // format wa.me (sans + ni espaces)

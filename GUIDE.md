@@ -396,6 +396,17 @@ Ajoute aussi son lien dans `app/components/Nav.tsx`.
 donne l'URL** (`la-carriere.json` → `/fr/galerie/la-carriere`). La page se crée
 toute seule.
 
+**Le plus simple — un dossier de photos → un reportage** (un seul commande) :
+
+```bash
+npm run import-reportage -- "/chemin/vers/le/dossier" "Titre du reportage"
+```
+Ça compresse les photos, les range dans `public/photos/<slug>/`, et crée le
+`content/reportages/<slug>.json` pré-rempli. Il ne reste qu'à écrire les
+titres/légendes dans ce JSON, puis `git add/commit/push`.
+
+**À la main**, si tu préfères :
+
 1. Dépose les photos dans `public/photos/`.
 2. Copie un fichier existant dans `content/reportages/` et renomme-le.
 3. Remplis les champs :

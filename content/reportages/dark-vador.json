@@ -1,0 +1,53 @@
+{
+  "title_fr": "Dark Vador",
+  "title_en": "",
+  "category_fr": "Reportage",
+  "category_en": "",
+  "cover": "/photos/dark-vador/2014-05-01t120000z-398576239-gm1ea510op201-rtrmadp-3-tunisia.jpg",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": false,
+  "order": 8,
+  "summary_fr": "",
+  "summary_en": "",
+  "intro_fr": "",
+  "intro_en": "",
+  "photos": [
+    {
+      "src": "/photos/dark-vador/2014-05-01t120000z-398576239-gm1ea510op201-rtrmadp-3-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/dark-vador/2014-05-03t120000z-1814724023-gm1ea540lyy01-rtrmadp-3-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/dark-vador/2014-05-04t120000z-331108315-gm1ea540ml101-rtrmadp-3-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/dark-vador/2014-05-04t120000z-1140415354-gm1ea540m3u01-rtrmadp-3-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/dark-vador/2016-01-11t120000z-919783616-gf20000090598-rtrmadp-3-film-starwars-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title_fr": "La révolution tunisienne",
+  "title_en": "",
+  "category_fr": "Reportage",
+  "category_en": "",
+  "cover": "/photos/la-revolution-tunisienne/01-2.jpg",
+  "year": "",
+  "location_fr": "",
+  "location_en": "",
+  "featured": true,
+  "order": 2,
+  "summary_fr": "",
+  "summary_en": "",
+  "intro_fr": "",
+  "intro_en": "",
+  "photos": [
+    {
+      "src": "/photos/la-revolution-tunisienne/01-2.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/la-revolution-tunisienne/10.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/la-revolution-tunisienne/20.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/la-revolution-tunisienne/30.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/la-revolution-tunisienne/2011-01-17t120000z-630332990-gm1e71h1mrl01-rtrmadp-3-tunisia-protests.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    },
+    {
+      "src": "/photos/la-revolution-tunisienne/2011-01-18t120000z-652723698-gm1e71j02ok01-rtrmadp-3-tunisia.jpg",
+      "alt_fr": "",
+      "alt_en": "",
+      "caption_fr": "",
+      "caption_en": ""
+    }
+  ]
+}
