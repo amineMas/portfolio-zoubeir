@@ -22,9 +22,12 @@
   --surface: #131313; /* cartes / cadres photo avant chargement */
 }
 
-/* Décale l'ancre de scroll pour ne pas passer sous le header collant. */
+/* Décale l'ancre de scroll pour ne pas passer sous le header collant.
+   overflow-x: clip = filet de sécurité contre tout débordement horizontal
+   (aucune barre de scroll latérale), sans casser le header `sticky`. */
 html {
   scroll-padding-top: 4rem;
+  overflow-x: clip;
 }
 
 /* Palette sombre imposée (on ne suit PAS le thème système : un portfolio photo
