@@ -45,7 +45,6 @@ export const ui = {
       fr: "Des reportages photographiques — chaque série raconte une histoire.",
       en: "Photographic reportage — each series tells a story.",
     },
-    photos: { fr: "photos", en: "photos" },
     back: { fr: "Retour à la galerie", en: "Back to gallery" },
   },
   about: {

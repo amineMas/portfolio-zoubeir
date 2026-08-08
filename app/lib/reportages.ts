@@ -61,11 +61,18 @@ const optional = (fr?: string, en?: string): Localized | undefined =>
   fr?.trim() || en?.trim() ? loc(fr, en) : undefined;
 
 // Lit les vraies dimensions de l'image sur le disque (zéro saisie manuelle).
+// Tient compte de l'orientation EXIF : pour une photo portrait (orientation 5-8),
+// largeur et hauteur sont inversées par rapport à l'affichage → on les remet
+// dans le bon sens, sinon le cadre serait déformé.
 async function readDimensions(src: string) {
   try {
     const meta = await sharp(path.join(PUBLIC_DIR, src)).metadata();
-    // .rotate() n'est pas appliqué ici : on lit les dimensions telles quelles.
-    return { width: meta.width ?? 1600, height: meta.height ?? 1067 };
+    let width = meta.width ?? 1600;
+    let height = meta.height ?? 1067;
+    if (meta.orientation && meta.orientation >= 5) {
+      [width, height] = [height, width];
+    }
+    return { width, height };
   } catch {
     // Photo introuvable/illisible : on ne casse pas le site, on met un ratio 3:2.
     console.warn(`[reportages] dimensions illisibles pour ${src}`);
@@ -87,38 +94,47 @@ export async function getReportages(): Promise<Reportage[]> {
     return [];
   }
 
-  const list = await Promise.all(
-    files.map(async (file) => {
-      const raw = JSON.parse(
-        await fs.readFile(path.join(CONTENT_DIR, file), "utf8"),
-      );
-      const photos: Photo[] = await Promise.all(
-        (raw.photos ?? []).map(async (p: Record<string, string>) => ({
-          src: p.src,
-          ...(await readDimensions(p.src)),
-          alt: loc(p.alt_fr, p.alt_en),
-          caption: optional(p.caption_fr, p.caption_en),
-        })),
-      );
+  const loaded = await Promise.all(
+    files.map(async (file): Promise<Reportage | null> => {
+      // Un fichier fautif (JSON invalide, champ manquant) est IGNORÉ avec un
+      // avertissement, au lieu de faire planter tout le site. Robustesse : le
+      // contenu est édité à la main / par un CMS, une coquille ne doit rien casser.
+      try {
+        const raw = JSON.parse(
+          await fs.readFile(path.join(CONTENT_DIR, file), "utf8"),
+        );
+        const photos: Photo[] = await Promise.all(
+          (raw.photos ?? []).map(async (p: Record<string, string>) => ({
+            src: p.src,
+            ...(await readDimensions(p.src)),
+            alt: loc(p.alt_fr, p.alt_en),
+            caption: optional(p.caption_fr, p.caption_en),
+          })),
+        );
 
-      const reportage: Reportage = {
-        slug: file.replace(/\.json$/, ""), // le nom du fichier = l'URL
-        title: loc(raw.title_fr, raw.title_en),
-        category: loc(raw.category_fr, raw.category_en),
-        cover: raw.cover ?? photos[0]?.src ?? "",
-        year: raw.year?.trim() || undefined,
-        location: optional(raw.location_fr, raw.location_en),
-        featured: Boolean(raw.featured),
-        order: Number(raw.order ?? 999),
-        summary: loc(raw.summary_fr, raw.summary_en),
-        intro: optional(raw.intro_fr, raw.intro_en),
-        photos,
-      };
-      return reportage;
+        return {
+          slug: file.replace(/\.json$/, ""), // le nom du fichier = l'URL
+          title: loc(raw.title_fr, raw.title_en),
+          category: loc(raw.category_fr, raw.category_en),
+          cover: raw.cover ?? photos[0]?.src ?? "",
+          year: raw.year?.trim() || undefined,
+          location: optional(raw.location_fr, raw.location_en),
+          featured: Boolean(raw.featured),
+          order: Number(raw.order ?? 999),
+          summary: loc(raw.summary_fr, raw.summary_en),
+          intro: optional(raw.intro_fr, raw.intro_en),
+          photos,
+        };
+      } catch (e) {
+        console.warn(`[reportages] fichier ignoré (${file}) :`, e);
+        return null;
+      }
     }),
   );
 
-  list.sort((a, b) => a.order - b.order);
+  const list = loaded
+    .filter((r): r is Reportage => r !== null)
+    .sort((a, b) => a.order - b.order);
   cache = list;
   return list;
 }

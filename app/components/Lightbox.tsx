@@ -35,25 +35,46 @@ export default function Lightbox({
     onNavigate((index + dir + photos.length) % photos.length);
   };
 
-  // Clavier + verrouillage du scroll du fond pendant l'ouverture.
+  // Ouverture/fermeture : verrouille le scroll du fond, met le focus dans la
+  // modale, et RESTAURE le focus sur l'élément déclencheur à la fermeture.
+  // (Dépend de `open` seulement → non perturbé par la navigation entre photos.)
   useEffect(() => {
     if (!open) return;
+    const prevFocus = document.activeElement as HTMLElement | null;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    dialogRef.current?.focus();
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      prevFocus?.focus?.(); // rend le focus à la vignette cliquée
+    };
+  }, [open]);
 
+  // Clavier : Échap ferme, ← → naviguent, Tab reste piégé dans la modale.
+  // (Dépend aussi de `index` pour que `go` utilise la photo courante.)
+  useEffect(() => {
+    if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
       else if (e.key === "ArrowRight") go(1);
       else if (e.key === "ArrowLeft") go(-1);
+      else if (e.key === "Tab") {
+        // Piège à focus : on boucle sur les boutons de la modale.
+        const els = dialogRef.current?.querySelectorAll<HTMLElement>("button");
+        if (!els || els.length === 0) return;
+        const first = els[0];
+        const last = els[els.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     document.addEventListener("keydown", onKey);
-
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    dialogRef.current?.focus();
-
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      document.body.style.overflow = prevOverflow;
-    };
+    return () => document.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, index]);
 
