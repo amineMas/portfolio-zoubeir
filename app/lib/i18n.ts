@@ -18,6 +18,13 @@ export const t = (s: Localized, lang: Locale) => s[lang];
 
 // ─── Dictionnaire d'interface (libellés fixes du site) ──────────────────────
 export const ui = {
+  meta: {
+    // Description affichée dans les résultats Google et les aperçus de partage.
+    description: {
+      fr: "Zoubeir Souissi, photojournaliste tunisien basé à Tunis, collaborateur de Reuters depuis 2008 : actualité, portraits et reportages. Photographie de presse en Tunisie et à l'international.",
+      en: "Zoubeir Souissi, a Tunisian photojournalist based in Tunis, working with Reuters since 2008: news, portraits and reportage. Press photography in Tunisia and worldwide.",
+    },
+  },
   nav: {
     home: { fr: "Accueil", en: "Home" },
     gallery: { fr: "Galerie", en: "Gallery" },

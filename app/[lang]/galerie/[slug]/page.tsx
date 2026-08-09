@@ -23,10 +23,22 @@ export async function generateMetadata({
   const { lang, slug } = await params;
   const locale = isLocale(lang) ? lang : "fr";
   const r = await getReportage(slug);
+  if (!r) return { title: "Zoubeir Souissi" };
+
+  const cover = r.photos.find((p) => p.src === r.cover) ?? r.photos[0];
+  const title = t(r.title, locale);
+  const description = t(r.summary, locale) || undefined;
+
   return {
-    title: r
-      ? `${t(r.title, locale)} — Zoubeir Souissi`
-      : "Zoubeir Souissi",
+    title, // le gabarit du layout ajoute « — Zoubeir Souissi »
+    description,
+    openGraph: {
+      title,
+      description,
+      images: cover
+        ? [{ url: cover.src, width: cover.width, height: cover.height, alt: title }]
+        : undefined,
+    },
   };
 }
 

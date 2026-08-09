@@ -31,6 +31,11 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Exclut les internes (_next) et tout fichier avec extension (ex. /photos/x.jpg).
-  matcher: ["/((?!_next|.*\\..*).*)"],
+  // Exclut : les internes (_next), les routes techniques sans extension
+  // (favicon /icon, /opengraph-image, /apple-icon, /manifest), et tout fichier
+  // avec extension (/photos/x.jpg, /sitemap.xml, /robots.txt…).
+  // Sans ça, le proxy redirigerait /icon vers /fr/icon (favicon cassé).
+  matcher: [
+    "/((?!_next|icon|apple-icon|opengraph-image|twitter-image|manifest|.*\\..*).*)",
+  ],
 };

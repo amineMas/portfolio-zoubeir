@@ -15,7 +15,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const locale = isLocale(lang) ? lang : "fr";
-  return { title: `${t(ui.contact.title, locale)} — Zoubeir Souissi` };
+  return { title: t(ui.contact.title, locale) };
 }
 
 export default async function ContactPage({
